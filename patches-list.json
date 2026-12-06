@@ -482,10 +482,28 @@
     },
     {
       "name": "Remove Halfbrick+ check",
-      "description": "Removes the Halfbrick+ subscription pop-up that blocks the game, so it can be played offline. Works on Halfbrick's Unity games with Halfbrick+. Only the arm64-v8a library is kept.",
-      "default": false,
+      "description": "Removes the Halfbrick+ subscription pop-up that blocks the game, so it can be played offline. Only the arm64-v8a library is kept.",
+      "default": true,
       "category": null,
-      "compatiblePackages": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.halfbrick.fruitninja",
+          "name": "Fruit Ninja Classic",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": "#3E8E2F",
+          "signatures": null,
+          "targets": [
+            {
+            "version": "3.39.3",
+            "versionCodes": {"ARM64_V8A": 89972000, "ARMEABI_V7A": 89972000, "X86_64": 89972000, "X86": 89972000},
+            "isExperimental": false,
+            "minSdk": null,
+            "description": null
+          }
+          ]
+        }
+      ],
       "options": []
     },
     {
